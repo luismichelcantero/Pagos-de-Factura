@@ -1,0 +1,49 @@
+name: pago_de_facturas
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+dependencies:
+  image: ^4.0.0
+  extension_google_sign_in_as_googleapis_auth: ^2.0.12
+  googleapis_auth: ^1.6.0
+  googleapis: ^13.2.0
+  google_sign_in: '>=6.2.1'
+  local_auth: ^2.0.0
+  path_provider: ^2.0.0
+  file_picker: '>=8.1.2'
+  crypto: ^3.0.0
+  package_info_plus: ^9.0.0
+  share_plus: ^10.0.0
+  file_saver: 0.3.1
+  printing: ^5.0.0
+  pdf: ^3.0.0
+  intl: 0.20.2
+  uuid: ^4.0.0
+  shared_preferences: ^2.0.0
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  go_router: ^16.2.0
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/app_logo.png
+  remove_alpha_ios: true
